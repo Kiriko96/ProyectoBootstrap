@@ -1,0 +1,30 @@
+/* resources/css/app.css */
+body {
+    background-color: #fcfcfc; /* Un blanco roto, más elegante que el blanco puro */
+    font-family: 'Outfit', sans-serif;
+}
+
+/* En lugar del azul sólido de la foto, usamos un tono suave */
+header.bg-light {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef) !important;
+}
+
+/* Estilo único para las tarjetas de Kiriko */
+.card {
+    border-radius: 15px; /* Más redondeadas que la imagen de referencia */
+    transition: all 0.3s ease;
+}
+
+/* Un pequeño efecto de profundidad cuando pasas el mouse */
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08) !important;
+}
+
+.text-info {
+    color: #0dcaf0 !important; /* El color cyan de tu código anterior */
+}
+
+.btn-outline-info {
+    border-width: 2px;
+    font-weight: 600;
+}
